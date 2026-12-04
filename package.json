@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@sqlite.org/sqlite-wasm": "^3.54.1-build1",
-    "chart.js": "^4.4.7",
+    "chart.js": "^4.6.2",
     "drizzle-orm": "^0.45.4",
     "hash-wasm": "^4.13.0",
     "hono": "^4.13.18",
